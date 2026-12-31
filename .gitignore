@@ -1,0 +1,10 @@
+/mdlinkguard
+/mdlinkguard.exe
+/bin/
+/dist/
+*.test
+*.out
+coverage.*
+.idea/
+.vscode/
+.DS_Store
